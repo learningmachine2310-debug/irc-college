@@ -1,0 +1,144 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 18 Mar 2026 10:50:24 at http://icweesist.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://icweesist.com/ -O1 "C:\My Web Sites\irc" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:04:23	Warning: 	Retry after error 500 (Internal Server Error) at link icweesist.com/downloads/ICETAS-Brochure.pdf (from icweesist.com/)
+11:04:24	Error: 	"Not Found" (404) at link icweesist.com/assets/libs/owlcarousel/owl.video.play.png (from icweesist.com/assets/libs/owlcarousel/owl.carousel.min.css)
+11:04:24	Error: 	"Not Found" (404) at link icweesist.com/assets/css/..img/tech-explore.png (from icweesist.com/assets/css/style-default.min.css)
+11:04:24	Warning: 	Retry after error -4 (Incorrect length (950228 Bytes, 1254108 expected)) at link icweesist.com/assets/img/schedule-bg-pattern.png (from icweesist.com/assets/css/style-default.min.css)
+11:04:25	Warning: 	Retry after error -4 (Incorrect length (542798 Bytes, 649531 expected)) at link icweesist.com/assets/img/schedule-christmas-pattern.png (from icweesist.com/assets/css/style-default.min.css)
+11:04:43	Error: 	"Not Found" (404) at link icweesist.com/assets/img/parallax/pl_mb1.png (from icweesist.com/assets/css/style-default.min.css)
+11:04:43	Warning: 	Retry after error -4 (Incorrect length (531797 Bytes, 695045 expected)) at link icweesist.com/assets/img/tech-explore.png (from icweesist.com/assets/css/style-default.min.css)
+11:05:10	Error: 	"Not Found" (404) at link icweesist.com/assets/css/..img/subscribe-bg-black.jpg (from icweesist.com/assets/css/style-default.min.css)
+11:05:10	Warning: 	Retry after error -4 (Incorrect length (276244 Bytes, 495249 expected)) at link icweesist.com/assets/img/gallery/view/Chennai-City.jpg (from icweesist.com/about-chennai.html)
+11:05:13	Warning: 	Retry after error -4 (Incorrect length (411440 Bytes, 625272 expected)) at link icweesist.com/assets/img/gallery/view/mahabalipuram.jpg (from icweesist.com/about-chennai.html)
+11:05:21	Warning: 	Retry after error 500 (Internal Server Error) at link icweesist.com/organizing-chair.html (from icweesist.com/co-conveners.html)
+11:05:23	Warning: 	Retry after error -4 (No data (connection closed)) at link icweesist.com/assets/css/line-awesome.min.css (from icweesist.com/conference-themes.html)
+11:13:38	Warning: 	Retry after error -4 (Incorrect length (281804 Bytes, 446410 expected)) at link icweesist.com/icwee-2024/assets/img/slider-6.jpg (from icweesist.com/icwee-2024/index.html)
+11:14:02	Warning: 	Retry after error -4 (Incorrect length (12105 Bytes, 3391919 expected)) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-Brochure.pdf (from icweesist.com/icwee-2024/index.html)
+11:14:05	Warning: 	Retry after error -4 (Incorrect length (528827 Bytes, 731041 expected)) at link icweesist.com/icwee-2024/assets/img/slider-3.jpg (from icweesist.com/icwee-2024/index.html)
+11:14:39	Warning: 	Retry after error -4 (Incorrect length (531231 Bytes, 820741 expected)) at link icweesist.com/icwee-2024/assets/img/slider-1.jpg (from icweesist.com/icwee-2024/index.html)
+11:15:30	Warning: 	Retry after error -4 (Incorrect length (532485 Bytes, 824543 expected)) at link icweesist.com/icwee-2024/assets/img/slider-2.jpg (from icweesist.com/icwee-2024/index.html)
+11:16:11	Warning: 	Retry after error -4 (Incorrect length (531685 Bytes, 615575 expected)) at link icweesist.com/icwee-2024/assets/img/slider-5.jpg (from icweesist.com/icwee-2024/index.html)
+11:16:58	Warning: 	file not stored in cache due to bogus state (broken size, expected 3391919 got 1099418): icweesist.com/icwee-2024/downloads/ICWEE-2024-Brochure.pdf
+11:23:20	Error: 	Exit requested by shell or user
+11:23:28	Warning: 	Retry after error -4 (Incorrect length (534422 Bytes, 849104 expected)) at link icweesist.com/icwee-2023/assets/img/slider-1.jpg (from icweesist.com/icwee-2023/index.html)
+11:23:28	Warning: 	Retry after error -4 (Incorrect length (1314897 Bytes, 1493203 expected)) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-book-of-abstracts.pdf (from icweesist.com/icwee-2023/index.html)
+11:23:28	Warning: 	Retry after error -4 (Incorrect length (2517145 Bytes, 3387113 expected)) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-Brochure.pdf (from icweesist.com/icwee-2023/index.html)
+11:23:30	Warning: 	Retry after error -4 (Incorrect length (1205765 Bytes, 1531704 expected)) at link icweesist.com/icwee-2021/downloads/ICWEE-2021.pdf (from icweesist.com/icwee-2021/index.html)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (734088 Bytes, 1001430 expected)) at link icweesist.com/icwee-2018/downloads/ICWEE-2018.pdf (from icweesist.com/icwee-2018/index.html)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/www.sathyabama.ac.in (from icweesist.com/contact.html)
+11:23:33	Warning: 	Retry after error 500 (Internal Server Error) at link icweesist.com/downloads/ICETAS-Brochure.pdf (from icweesist.com/)
+11:23:33	Warning: 	Retry after error 500 () at link icweesist.com/organizing-chair.html (from icweesist.com/co-conveners.html)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/assets/img/page-header.webp (from icweesist.com/assets/css/common-style.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/assets/img/map-pattern-2.png (from icweesist.com/assets/css/common-style.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/assets/img/square-pattern.png (from icweesist.com/assets/css/common-style.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/assets/img/wave-line.png (from icweesist.com/assets/css/common-style.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/assets/img/background-pattern.png (from icweesist.com/assets/css/common-style.css)
+11:23:33	Warning: 	Retry after error -4 (Interrupted transfer) at link icweesist.com/assets/css/line-awesome.min.css (from icweesist.com/conference-themes.html)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/assets/libs/owlcarousel/owl.video.play.png (from icweesist.com/icwee-2024/assets/libs/owlcarousel/owl.carousel.min.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/assets/css/..img/tech-explore.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (937160 Bytes, 1254108 expected)) at link icweesist.com/icwee-2024/assets/img/schedule-bg-pattern.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (529948 Bytes, 649531 expected)) at link icweesist.com/icwee-2024/assets/img/schedule-christmas-pattern.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/assets/img/parallax/pl_mb1.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (533132 Bytes, 695045 expected)) at link icweesist.com/icwee-2024/assets/img/tech-explore.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/assets/css/..img/subscribe-bg-black.jpg (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/assets/img/sbu-ICWEE-2024-logo.png (from icweesist.com/icwee-2024/about-cwm.html)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (532678 Bytes, 625272 expected)) at link icweesist.com/icwee-2024/assets/img/gallery/view/mahabalipuram.jpg (from icweesist.com/icwee-2024/about-chennai.html)
+11:23:33	Warning: 	Retry after error 500 (Internal Server Error) at link icweesist.com/icwee-2024/organizing-chair.html (from icweesist.com/icwee-2024/co-conveners.html)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (1843091 Bytes, 22802872 expected)) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-book-of-abstracts-for-participants.pdf (from icweesist.com/icwee-2024/downloads.html)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (1849585 Bytes, 2162105 expected)) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-Invitation.pdf (from icweesist.com/icwee-2024/downloads.html)
+11:23:33	Error: 	"Not Found" (404) at link icweesist.com/icwee-2024/www.sathyabama.ac.in (from icweesist.com/icwee-2024/contact.html)
+11:23:33	Warning: 	Retry after error -4 (Incorrect length (1099418 Bytes, 3391919 expected)) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-Brochure.pdf (from icweesist.com/icwee-2024/index.html)
+11:23:34	Error: 	"Not Found" (404) at link icweesist.com/icwee-2023/assets/libs/owlcarousel/owl.video.play.png (from icweesist.com/icwee-2023/assets/libs/owlcarousel/owl.carousel.min.css)
+11:23:34	Error: 	"Not Found" (404) at link icweesist.com/icwee-2023/assets/css/..img/tech-explore.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (413476 Bytes, 649531 expected)) at link icweesist.com/icwee-2023/assets/img/schedule-christmas-pattern.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:34	Error: 	"Not Found" (404) at link icweesist.com/icwee-2023/assets/img/parallax/pl_mb1.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (430795 Bytes, 695045 expected)) at link icweesist.com/icwee-2023/assets/img/tech-explore.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:34	Error: 	"Not Found" (404) at link icweesist.com/icwee-2023/assets/css/..img/subscribe-bg-black.jpg (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (267537 Bytes, 495249 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/view/Chennai-City.jpg (from icweesist.com/icwee-2023/about-chennai.html)
+11:23:34	Warning: 	Retry after error 500 (Internal Server Error) at link icweesist.com/icwee-2023/speaker.html (from icweesist.com/icwee-2023/speakers.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (187138 Bytes, 484352 expected)) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-registration-form.doc (from icweesist.com/icwee-2023/downloads.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (270273 Bytes, 516870 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-1.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Error: 	"Not Found" (404) at link icweesist.com/icwee-2023/assets/img/icwee2023-gallery/icwee2023-1.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (283153 Bytes, 495483 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-2.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (276085 Bytes, 505832 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-3.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (306772 Bytes, 528111 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-4.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (268107 Bytes, 549596 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-5.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (267926 Bytes, 524434 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-6.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (150496 Bytes, 464506 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-7.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:34	Warning: 	Retry after error -4 (Incorrect length (232569 Bytes, 513518 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-8.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:36	Warning: 	Retry after error -4 (Incorrect length (267466 Bytes, 519130 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-11.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:36	Warning: 	Retry after error -4 (Incorrect length (153569 Bytes, 462952 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-14.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:37	Warning: 	Retry after error -4 (Incorrect length (267685 Bytes, 538796 expected)) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-15.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/slider-1.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/slider-1.jpg (from icweesist.com/icwee-2023/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/downloads/ICWEE-2023-book-of-abstracts.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-book-of-abstracts.pdf (from icweesist.com/icwee-2023/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/downloads/ICWEE-2023-Brochure.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-Brochure.pdf (from icweesist.com/icwee-2023/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2021/downloads/ICWEE-2021.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2021/downloads/ICWEE-2021.pdf (from icweesist.com/icwee-2021/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2018/downloads/ICWEE-2018.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2018/downloads/ICWEE-2018.pdf (from icweesist.com/icwee-2018/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/downloads/ICETAS-Brochure.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/downloads/ICETAS-Brochure.pdf (from icweesist.com/)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/organizing-chair.html
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/organizing-chair.html (from icweesist.com/co-conveners.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/assets/css/line-awesome.min.css
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/assets/css/line-awesome.min.css (from icweesist.com/conference-themes.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/assets/img/schedule-bg-pattern.png
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/assets/img/schedule-bg-pattern.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/assets/img/schedule-christmas-pattern.png
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/assets/img/schedule-christmas-pattern.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/assets/img/tech-explore.png
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/assets/img/tech-explore.png (from icweesist.com/icwee-2024/assets/css/style-default.min.css)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/assets/img/gallery/view/mahabalipuram.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/assets/img/gallery/view/mahabalipuram.jpg (from icweesist.com/icwee-2024/about-chennai.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/organizing-chair.html
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/organizing-chair.html (from icweesist.com/icwee-2024/co-conveners.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/downloads/ICWEE-2024-book-of-abstracts-for-participants.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-book-of-abstracts-for-participants.pdf (from icweesist.com/icwee-2024/downloads.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/downloads/ICWEE-2024-Invitation.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-Invitation.pdf (from icweesist.com/icwee-2024/downloads.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2024/downloads/ICWEE-2024-Brochure.pdf
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2024/downloads/ICWEE-2024-Brochure.pdf (from icweesist.com/icwee-2024/index.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/schedule-christmas-pattern.png
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/schedule-christmas-pattern.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/tech-explore.png
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/tech-explore.png (from icweesist.com/icwee-2023/assets/css/style-default.min.css)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/view/Chennai-City.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/view/Chennai-City.jpg (from icweesist.com/icwee-2023/about-chennai.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/speaker.html
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/speaker.html (from icweesist.com/icwee-2023/speakers.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/downloads/ICWEE-2023-registration-form.doc
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/downloads/ICWEE-2023-registration-form.doc (from icweesist.com/icwee-2023/downloads.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-1.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-1.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-2.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-2.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-3.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-3.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-4.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-4.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-5.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-5.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-6.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-6.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-7.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-7.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-8.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-8.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-11.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-11.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-14.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-14.jpg (from icweesist.com/icwee-2023/gallery.html)
+11:23:49	Warning: 	File not added due to mirror cancel: icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-15.jpg
+11:23:49	Error: 	"mirror stopped by user" (-1) at link icweesist.com/icwee-2023/assets/img/gallery/icwee2023-gallery/icwee2023-15.jpg (from icweesist.com/icwee-2023/gallery.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 33 minutes 25 seconds : 577 links scanned, 477 files written (37801365 bytes overall) [50811822 bytes received at 25342 bytes/sec], 6122600 bytes transferred using HTTP compression in 207 files, ratio 20%, 2.1 requests per connection
+(54 errors, 79 warnings, 0 messages)
